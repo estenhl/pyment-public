@@ -13,8 +13,8 @@ This repository contains pretrained predictive models for structural Magnetic Re
 
 |Name|Publication|Identifier|
 |----|-----------|----------|
-|multi-2025|[Learning diverse and generic representations of the brain with large-scale multi-task pretraining](https://www.medrxiv.org/content/10.64898/2025.12.19.25342659v)|c18be19f64b4e398c446d871a7e9d35ec8c88f1d|
-|reg-2025|[Learning diverse and generic representations of the brain with large-scale multi-task pretraining](https://www.medrxiv.org/content/10.64898/2025.12.19.25342659v)|a8baaed43082ebac70427a8bf122ffd7c63b51e2|
+|multi-2025|[Learning diverse and generic representations of the brain with large-scale multi-task pretraining](https://doi.org/10.64898/2025.12.19.25342659)|c18be19f64b4e398c446d871a7e9d35ec8c88f1d|
+|reg-2025|[Learning diverse and generic representations of the brain with large-scale multi-task pretraining](https://doi.org/10.64898/2025.12.19.25342659)|a8baaed43082ebac70427a8bf122ffd7c63b51e2|
 |multi-2025-no-abcd|[Latent neural network representations of the brain reflect broad-scale adolescent phenotypic variation](https://www.biorxiv.org/content/10.64898/2026.04.16.718661v1.abstract)|1c8e9bc7c33af1625044fb1a54a03500ecc050c4|
 
 ## Downloading weights
